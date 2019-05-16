@@ -1,5 +1,7 @@
 This document describes how to reproduce the sequence number issue in MSocket. 
 
+**Pre-requisite**: `JRE 1.7+`,`JDK 1.7+`, `ant`
+
 **Error**: The MSocket library gets stuck after it runs out of positive sequence number space. 
 
 **Symptom**: The client is unable to read some trailing bytes that the server sent and is stuck in the read method.
