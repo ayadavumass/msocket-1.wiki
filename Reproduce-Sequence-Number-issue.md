@@ -13,11 +13,11 @@ change to the **errorcorrection** branch:
 ```
 git checkout errorcorrection
 ```
+
 build the jar file:
-````
-ant jar 
+````ant jar 
 ```
+
 change directory to exampleScripts:
-```
-cd exampleScripts
+```cd exampleScripts
 ````
