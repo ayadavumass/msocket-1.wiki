@@ -35,7 +35,7 @@ java -cp ../jars/msocket-1.0.0.jar:. MSocketServer
 ```
 run the client code as:
 ```
-java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost  200
+java -cp ../jars/msocket-1.0.0.jar:. MSocketClient localhost 2147483645 1000001
 ```
 Here second and third arguments are the number of bytes the client wants to request from the server in the first and second round respectively. Now if you set the second argument to **Integer.MAX_VALUE-2** and the third argument to **1000001**, the msocket code will get stuck. 
 
